@@ -1,0 +1,35 @@
+## Arquivos e pastas do Visual Studio
+.vs/
+bin/
+obj/
+
+## Arquivos de configuração do usuário
+*.user
+*.suo
+*.userosscache
+
+## Arquivos de build
+*.pdb
+*.ilk
+
+## Arquivos temporários
+*.tmp
+*.temp
+*.log
+
+## NuGet
+*.nupkg
+*.snupkg
+.nuget/
+
+## IDE
+.vscode/
+.idea/
+
+## Dependências
+packages/
+node_modules/
+
+## Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
